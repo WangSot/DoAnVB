@@ -92,7 +92,7 @@ Partial Class Form1
         Label2.Name = "Label2"
         Label2.Size = New Size(79, 15)
         Label2.TabIndex = 6
-        Label2.Text = "Mã Sinh Viên:"
+        Label2.Text = "Mã Khách Hàng:"
         ' 
         ' Label3
         ' 
@@ -101,7 +101,7 @@ Partial Class Form1
         Label3.Name = "Label3"
         Label3.Size = New Size(80, 15)
         Label3.TabIndex = 7
-        Label3.Text = "Tên Sinh Viên:"
+        Label3.Text = "Tên Khách Hàng:"
         ' 
         ' Label4
         ' 
@@ -110,7 +110,7 @@ Partial Class Form1
         Label4.Name = "Label4"
         Label4.Size = New Size(66, 15)
         Label4.TabIndex = 8
-        Label4.Text = "Điểm Toán:"
+        Label4.Text = "Địa Chỉ:"
         ' 
         ' Label5
         ' 
@@ -119,7 +119,7 @@ Partial Class Form1
         Label5.Name = "Label5"
         Label5.Size = New Size(60, 15)
         Label5.TabIndex = 9
-        Label5.Text = "Điểm Văn:"
+        Label5.Text = "Số điện thoại:"
         ' 
         ' TextBox1
         ' 
